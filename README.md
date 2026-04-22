@@ -31,4 +31,4 @@ Kemudian mengedit file template sesuai kebutuhan.
 
 ## Author
 
-Nama: (Isi nama kamu)
+Nama: Bagus Adhitama
